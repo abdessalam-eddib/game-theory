@@ -1,0 +1,11 @@
+field,category,count,source
+price_type,fixed,12,provider rows
+price_type,from,3,provider rows
+price_type,missing,5,provider rows
+cash,none,6,provider rows
+cash,some,12,provider rows
+cash,unclear,2,provider rows
+noncash,available,12,reported aggregate
+noncash,conditional,4,reported aggregate
+noncash,unavailable,2,reported aggregate
+noncash,unclear,2,reported aggregate

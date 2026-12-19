@@ -1,0 +1,21 @@
+id,name,price_type,price,evidence,cash,url
+NYC01,Brooklyn Craft Company,fixed,45,P,none,https://www.brooklyncraftcompany.com/pages/workshop-cancellation-policy
+NYC02,Element Brooklyn,fixed,45,P,some,https://gallery.elementbrooklyn.com/workshop-terms
+NYC03,Ashcan Clay,fixed,100,P,some,https://ashcanclay.com/classes/p/adults-all-levels-one-day-pottery-workshop
+NYC04,Wick & Pour,fixed,60,P,some,https://wickandpour.com/experiences/candle-making-class
+NYC05,Home Cooking New York,fixed,110,"P, O",none,https://homecookingny.com/cancellationpolicy/
+NYC06,Taste Buds Kitchen NYC,from,109,P,none,https://tastebudskitchen.com/class-policies/
+NYC07,Artshack Brooklyn,missing,,P,some,https://www.artshackbrooklyn.org/studio/date-night-workshops
+NYC08,UrbanGlass,missing,,P,some,https://urbanglass.org/classes/registration
+NYC09,Brooklyn Brainery,fixed,35,P,some,https://brooklynbrainery.com/refunds
+NYC10,Craftsman Ave,from,265,P,unclear,https://craftsmanave.com/faqs/
+NYC11,Choplet,fixed,90,P,none,https://choplet.com/privacy-policy/
+NYC12,Atelier Sucre,from,95,I,some,https://frenchencasllc.rezdy.com/438624/east-village-chocolate-souffl-apple-tart?iframe=1
+NYC13,Gasworks NYC,missing,,P,some,https://gasworksnyc.com/pages/refund-cancellation-policy
+NYC14,Happy Medium,fixed,35,I,none,https://happy-medium.co/events/FAQ
+NYC15,Hudson Table Brooklyn,missing,,P,none,https://hudsontable.com/brooklyn/frequently-asked-questions/
+NYC16,Institute of Culinary Education,fixed,150,P,some,https://recreational.ice.edu/About
+NYC17,Liloveve,fixed,180,P,unclear,https://liloveve.com/jewelry-classes/about/
+NYC18,BKLYN CLAY,fixed,85,P,some,https://bklynclay.com/tryday
+NYC19,Center for Book Arts,fixed,130,P,some,https://shop.centerforbookarts.org/collections/workshops
+NYC20,Brooklyn Metal Works,missing,,P,some,https://www.bkmetalworks.com/tasting-courses

@@ -1,0 +1,21 @@
+id,504,360,96,72,24,12,interpretation
+NYC01,1,1,1,1,1,1,credit only
+NYC02,0,0,0,0,1,1,more than 48h
+NYC03,0,0,0,0,0,1,at least 24h
+NYC04,0,0,0,0,1,1,at least 48h (Oct 17 archive)
+NYC05,1,1,1,1,1,1,class credit only
+NYC06,1,1,1,1,1,1,rescheduling only
+NYC07,0:1,0:1,0:1,0:1,1,1,3 days notice; refund amount not stated
+NYC08,0:1,0:1,1,1,1,1,more than 2 weeks; minus Eventbrite fees (unknown)
+NYC09,0:1,0:1,1,1,1,1,1 week notice; refund amount not stated
+NYC10,0:1,0:1,0:1,0:1,0:1,0:1,cash terms unclear; 0 and 1 are just bounds
+NYC11,1,1,1,1,1,1,single class credit only
+NYC12,0.2631578947368421:1,0.2631578947368421:1,1,1,1,1,5 days; minus $25 on $95 base and unknown charges
+NYC13,0,0,0.5,0.5,0.5,1,TryNights; 15 day and 24h cutoffs inclusive
+NYC14,1,1,1,1,1,1,assumed no cash refund (provisional)
+NYC15,1,1,1,1,1,1,credit only if resold
+NYC16,0.2,0.2,1,1,1,1,2 weeks; $30 fee on $150 ticket
+NYC17,0:1,0:1,1,1,1,1,no refund within 1 week; earlier cash terms unclear
+NYC18,0,0,0,0,1,1,at least 48h
+NYC19,0,0,1,1,1,1,2 weeks notice; fixed tuition refunded
+NYC20,0.1,0.1,0.5,0.5,0.75,0.75,assumes 24h and 12h are not same-day

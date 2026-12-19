@@ -1,0 +1,40 @@
+Wick & Pour, candle-making class, NoLita studio (NYC04)
+
+$60 per person. From the cancellation policy:
+"We provide full refunds for cancellations made at least 48 hours before your class."
+No refunds for same-day or next-day cancellations. The page doesn't
+cover every time between 24 and 48 hours, but none of the lead times fall there.
+
+Page title: Candle Making Class | Wick & Pour in NYC
+URL: https://wickandpour.com/experiences/candle-making-class
+Archive: Common Crawl CC-MAIN-2026-43
+Capture: 2026-10-17 21:38:51 UTC (17:38:51 New York time)
+HTTP status: 200
+WARC record ID: urn:uuid:01a14bcd-a923-7e99-8db4-027ad375169b
+Index query: https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=wickandpour.com%2F*&output=json
+WARC file: https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-43/segments/1791170350306.98/warc/CC-MAIN-20261017202842-20261017232842-00245.warc.gz
+Compressed offset: 496577435
+Compressed length: 30447 bytes
+Payload SHA-1 (Base32): AUWTFVIVC3YMJ3FGTBJOIFC2OMJH3OTV
+WARC block SHA-1 (Base32): GDGFLOMT3JRT7XTWRATGDFSAW36LAZYD
+
+To check it (needs curl and Python 3):
+
+curl -fsSL --range 496577435-496607881 --max-filesize 30447 'https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-43/segments/1791170350306.98/warc/CC-MAIN-20261017202842-20261017232842-00245.warc.gz' -o wick.warc.gz
+python3 - <<'PYTHON'
+import base64, gzip, hashlib, html, re
+record = gzip.open('wick.warc.gz', 'rb').read()
+header, block = record.split(b'\r\n\r\n', 1)
+block = block[:-4]
+payload = block.split(b'\r\n\r\n', 1)[1]
+def digest(data):
+    return base64.b32encode(hashlib.sha1(data).digest()).decode()
+assert digest(block) == 'GDGFLOMT3JRT7XTWRATGDFSAW36LAZYD'
+assert digest(payload) == 'AUWTFVIVC3YMJ3FGTBJOIFC2OMJH3OTV'
+print(header.decode())
+text = html.unescape(re.sub('<[^>]*>', ' ', payload.decode()))
+text = ' '.join(text.split())
+for phrase in ('$60 per person', 'We provide full refunds', 'same day or next day'):
+    pos = text.index(phrase)
+    print(text[pos:pos+95])
+PYTHON
