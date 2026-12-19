@@ -5,7 +5,7 @@ Abdessalam Ed-dib · NYU Tandon · ECE-GY 6263 Game Theory · Fall 2026
 
 Two workshops meet at the same time. You can book both today, find out later which one you prefer, and cancel the other. The report looks at what that option is worth, and how much of the saving from cheaper booking management the workshops can take back through cancellation fees.
 
-This repo has the code for the figures and tables. Some inputs are reconstructed.
+This repo has the code for the figures and tables. 
 
 ![Order of decisions](figures/timeline.png)
 
